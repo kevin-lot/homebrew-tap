@@ -1,6 +1,6 @@
 cask "gitkree" do
-  version "0.91.2"
-  sha256 "9210096cdf609239e6f1319d6876204be534f69bfdf9ffaab7a0e7ce229581e2"
+  version "0.91.3"
+  sha256 "c5fcf62bad7fbb63eb87a0689ab3a874b4e1fce4a31a5f7e24d537e170ba64cd"
 
   url "https://github.com/kevin-lot/gitkree/releases/download/v#{version}/gitkree-#{version}-macos-arm64.zip"
   name "Gitkree"
